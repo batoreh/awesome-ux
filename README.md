@@ -54,6 +54,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [InVisionApp](http://www.invisionapp.com/): A Software for digital product design, design workflow and team collaboration.
 - [Framer](https://framer.com): A Software for digital product design, design workflow and team collaboration based on production ready code with easy handover for developers.
 - [Figma](https://figma.com): A Software for digital product design, design workflow and team collaboration.
+- [Kling AI](https://kling.ai/): AI video and image generation studio with open-source [agent skills](https://github.com/klingai-tech/skills) and remote MCP support for motion prototypes and user-journey storyboards.
 - [Sketch](https://sketchapp.com/): A Software for digital product design.
 - [UXPin](http://www.uxpin.com/): Agile UX in one place: design systems, prototyping, and documentation together.- [Website wireframes: Mockingbird](http://gomockingbird.com)
 - [UX Project Checklist](http://uxchecklist.github.io/): A checklist to use as guide for an UX project;
